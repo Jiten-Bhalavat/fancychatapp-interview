@@ -1,0 +1,39 @@
+{
+  "name": "fancychatapp-interview",
+  "version": "1.0.0",
+  "description": "A Next.js chat application using OpenRouter API",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jiten-Bhalavat/fancychatapp-interview.git"
+  },
+  "keywords": ["nextjs", "chat", "openrouter", "ai"],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Jiten-Bhalavat/fancychatapp-interview/issues"
+  },
+  "homepage": "https://github.com/Jiten-Bhalavat/fancychatapp-interview#readme",
+  "dependencies": {
+    "next": "^12.3.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "typescript": "^4.9.5",
+    "@types/react": "^18.2.0",
+    "@types/node": "^16.18.0",
+    "@types/react-dom": "^18.2.0",
+    "tailwindcss": "^3.3.0",
+    "postcss": "^8.4.0",
+    "autoprefixer": "^10.4.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^12.3.4"
+  }
+}
